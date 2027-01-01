@@ -216,18 +216,6 @@ const chains = [
     shortName: "primuschain",
   },
   {
-    name: "POA Network Core",
-    infoURL: "https://poa.network",
-    chainId: 99,
-    nativeCurrency: {
-      name: "POA Network Core Ether",
-      symbol: "POA",
-      decimals: 18,
-    },
-    chain: "POA",
-    shortName: "poa",
-  },
-  {
     name: "EtherInc",
     infoURL: "https://einc.io",
     chainId: 101,
@@ -358,18 +346,6 @@ const chains = [
     },
     chain: "SWAN",
     shortName: "Swan",
-  },
-  {
-    name: "Kroma",
-    infoURL: "https://kroma.network",
-    chainId: 255,
-    nativeCurrency: {
-      name: "Ether",
-      symbol: "ETH",
-      decimals: 18,
-    },
-    chain: "ETH",
-    shortName: "kroma",
   },
   {
     name: "High Performance Blockchain",
@@ -997,7 +973,7 @@ const chains = [
   },
   {
     name: "Morph",
-    infoURL: "https://morphl2.io",
+    infoURL: "https://morph.network",
     chainId: 2818,
     nativeCurrency: {
       name: "Ether",
@@ -1728,16 +1704,16 @@ const chains = [
     shortName: "reddio",
   },
   {
-    name: "Memento Mainnet",
-    infoURL: "",
-    chainId: 51888,
+    name: "Regulated Layer One",
+    infoURL: "https://rl1.network",
+    chainId: 53147,
     nativeCurrency: {
-      name: "Ether",
-      symbol: "ETH",
+      name: "RL1 Ether",
+      symbol: "RETH",
       decimals: 18,
     },
-    chain: "Memento",
-    shortName: "memento-mainnet",
+    chain: "RL1",
+    shortName: "rl1",
   },
   {
     name: "BirdLayer",
@@ -2196,6 +2172,18 @@ const chains = [
     shortName: "ats",
   },
   {
+    name: "BrainChain",
+    infoURL: "https://usebrainchain.com",
+    chainId: 274663,
+    nativeCurrency: {
+      name: "Ether",
+      symbol: "ETH",
+      decimals: 18,
+    },
+    chain: "ETH",
+    shortName: "brainchain",
+  },
+  {
     name: "Athene Parthenon",
     infoURL:
       "https://raas.gelato.network/rollups/details/public/athene-parthenon",
@@ -2593,6 +2581,18 @@ const chains = [
     shortName: "dbkchain",
   },
   {
+    name: "BB84",
+    infoURL: "https://bb84.com",
+    chainId: 42069000,
+    nativeCurrency: {
+      name: "Ether",
+      symbol: "ETH",
+      decimals: 18,
+    },
+    chain: "ETH",
+    shortName: "bb84",
+  },
+  {
     name: "Aquachain",
     infoURL: "https://aquachain.github.io",
     chainId: 61717561,
@@ -2653,6 +2653,30 @@ const chains = [
     },
     chain: "ETH",
     shortName: "opcelestia-raspberry",
+  },
+  {
+    name: "Umbra Mainnet Stealth",
+    infoURL: "",
+    chainId: 201400007,
+    nativeCurrency: {
+      name: "Ether",
+      symbol: "ETH",
+      decimals: 18,
+    },
+    chain: "USM",
+    shortName: "umbra-mainnet",
+  },
+  {
+    name: "Memento Mainnet",
+    infoURL: "https://mementoblockchain.com",
+    chainId: 886229927,
+    nativeCurrency: {
+      name: "Ether",
+      symbol: "ETH",
+      decimals: 18,
+    },
+    chain: "Memento",
+    shortName: "memento",
   },
   {
     name: "Ancient8",
